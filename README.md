@@ -1,2 +1,2 @@
-# Projet-Data---Analyse-de-donn-es
-Ce projet me permettra d'avoir les bases en analyse sur la Data. 
+# Projet-Data---Analyse-de-données
+Ce projet me permettra d'acquérir les bases en analyse de données en Data. 
